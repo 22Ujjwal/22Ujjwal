@@ -39,7 +39,6 @@
     <td align="center"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/chatgpt-icon.png" width="50" height="50" alt="OpenAI"/></td>
     <td align="center"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/grok-icon.png" width="50" height="50" alt="Grok"/></td>
     <td align="center"><img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="50" height="50" alt="Seaborn"/></td>
-    <td align="center"><img src="https://cdn.brandfetch.io/idrRDmZ2_F/w/180/h/180/theme/light/logo.png?c=1dxbfHSJFAPEGdCLU4o5B" width="50" height="50" alt="Ollama"/></td>
     <td align="center"><img src="https://avatars.githubusercontent.com/u/54333248?s=200&v=4" width="50" height="50" alt="Pinecone"/></td>
     <td align="center"><img src="https://www.memoryplugin.com/_next/image?url=%2Fimages%2FClaude-ai-logo%20(1).png&w=3840&q=75" width="50" height="50" alt="Claude"/></td>
   </tr></table>
